@@ -1,0 +1,4 @@
+database:
+  driver: sqlite
+  url: sqlite:///athena.db
+  pool_size: 5

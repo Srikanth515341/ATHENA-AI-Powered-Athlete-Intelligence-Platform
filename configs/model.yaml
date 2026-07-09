@@ -1,0 +1,6 @@
+model:
+  type: xgboost
+  random_seed: 42
+  hyperparameters:
+    learning_rate: 0.1
+    n_estimators: 100

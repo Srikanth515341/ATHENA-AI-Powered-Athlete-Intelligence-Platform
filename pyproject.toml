@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "athena"
+version = "0.1.0"
+description = "AI-powered athlete intelligence platform."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []

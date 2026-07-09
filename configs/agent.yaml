@@ -1,0 +1,7 @@
+agents:
+  data_agent:
+    enabled: true
+  prediction_agent:
+    enabled: true
+  explainability_agent:
+    enabled: true
